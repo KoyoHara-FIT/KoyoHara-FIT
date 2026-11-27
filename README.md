@@ -1,6 +1,6 @@
 <!-- ===================== Header ===================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:24283b,100:7aa2f7&height=220&section=header&text=Koyo%20Hara&fontSize=64&fontColor=ffffff&fontAlignY=36&desc=Computer%20Vision%20%26%20Machine%20Learning%20Developer&descAlignY=58&descSize=20&animation=fadeIn" width="100%" alt="header"/>
+  <img src="./header.svg" width="100%" alt="header"/>
 </p>
 
 <p align="center">
@@ -142,5 +142,5 @@ flowchart LR
 
 <!-- ===================== Footer ===================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,50:24283b,100:1a1b27&height=120&section=footer" width="100%" alt="footer"/>
+  <img src="./footer.svg" width="100%" alt="footer"/>
 </p>

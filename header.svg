@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1a1b27"/>
+      <stop offset="0.5" stop-color="#24283b"/>
+      <stop offset="1" stop-color="#7aa2f7"/>
+    </linearGradient>
+    <style>
+      .t{font:700 64px 'Segoe UI','Helvetica Neue',Arial,sans-serif;fill:#ffffff;animation:f 1.2s ease-out both}
+      .s{font:500 22px 'Segoe UI','Helvetica Neue',Arial,sans-serif;fill:#c0caf5;letter-spacing:1px;animation:f 1.2s .4s ease-out both}
+      @keyframes f{from{opacity:0}to{opacity:1}}
+    </style>
+  </defs>
+  <path fill="url(#g)" opacity="0.45" d="M0,0 H1200 V185 C1000,135 800,235 600,185 C400,135 200,235 0,185 Z">
+    <animate attributeName="d" dur="9s" repeatCount="indefinite"
+      values="M0,0 H1200 V185 C1000,135 800,235 600,185 C400,135 200,235 0,185 Z;
+              M0,0 H1200 V185 C1000,235 800,135 600,185 C400,235 200,135 0,185 Z;
+              M0,0 H1200 V185 C1000,135 800,235 600,185 C400,135 200,235 0,185 Z"/>
+  </path>
+  <path fill="url(#g)" d="M0,0 H1200 V170 C1000,220 800,120 600,170 C400,220 200,120 0,170 Z">
+    <animate attributeName="d" dur="7s" repeatCount="indefinite"
+      values="M0,0 H1200 V170 C1000,220 800,120 600,170 C400,220 200,120 0,170 Z;
+              M0,0 H1200 V170 C1000,120 800,220 600,170 C400,120 200,220 0,170 Z;
+              M0,0 H1200 V170 C1000,220 800,120 600,170 C400,220 200,120 0,170 Z"/>
+  </path>
+  <text class="t" x="600" y="100" text-anchor="middle">Koyo Hara</text>
+  <text class="s" x="600" y="142" text-anchor="middle">Computer Vision &amp; Machine Learning Developer</text>
+</svg>
